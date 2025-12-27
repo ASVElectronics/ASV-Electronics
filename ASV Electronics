@@ -1,0 +1,196 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.S.V. Electronics | AC Sales & Services in Rajkot</title>
+  <meta name="description" content="A.S.V. Electronics offers new & second-hand AC sales, installation, servicing, and repair in Rajkot. Call or WhatsApp +91 88660 65200 for quick service." />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0077b6, #0096c7);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.6rem;
+    }
+    header p {
+      font-size: 1.1rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background-color: #ffb703;
+      color: #000;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #023047;
+    }
+    .services, .pricing, .reviews, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #0077b6;
+    }
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #219ebc;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #023047;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px 18px;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>A.S.V. Electronics</h1>
+    <p>New & Used AC Sales | Installation | Repair | Servicing in Rajkot</p>
+    <a href="tel:+918866065200" class="btn">Call Now</a>
+  </header>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>New AC Sales</h3>
+        <p>Branded split & window ACs with manufacturer warranty.</p>
+      </div>
+      <div class="card">
+        <h3>Second-Hand AC Sales</h3>
+        <p>Budget-friendly used ACs, fully checked & working.</p>
+      </div>
+      <div class="card">
+        <h3>AC Installation & Fitting</h3>
+        <p>Professional installation for homes, offices & shops.</p>
+      </div>
+      <div class="card">
+        <h3>AC Servicing & Repair</h3>
+        <p>General service, gas refill, leakage repair & AMC.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pricing Packages</h2>
+    <div class="pricing">
+      <div class="card">
+        <h3>Basic AC Service</h3>
+        <p class="price">₹499*</p>
+        <p>Cleaning & basic check-up</p>
+      </div>
+      <div class="card">
+        <h3>Installation</h3>
+        <p class="price">₹999*</p>
+        <p>Standard split AC installation</p>
+      </div>
+      <div class="card">
+        <h3>Gas Refilling</h3>
+        <p class="price">₹1,800 to 3,800*</p>
+        <p>Including leak test</p>
+      </div>
+    </div>
+    <p>*Prices may vary based on site condition</p>
+  </section>
+
+  <section>
+    <h2>Customer Reviews</h2>
+    <div class="reviews">
+      <div class="card">
+        <p>⭐⭐⭐⭐⭐<br>Very quick service and reasonable price. AC working perfectly.</p>
+        <strong>- Rajkot Customer</strong>
+      </div>
+      <div class="card">
+        <p>⭐⭐⭐⭐⭐<br>Purchased second-hand AC, excellent condition and cooling.</p>
+        <strong>- Office Client</strong>
+      </div>
+      <div class="card">
+        <p>⭐⭐⭐⭐⭐<br>Professional fitting and polite staff. Highly recommended.</p>
+        <strong>- Home Customer</strong>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Work Gallery</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/400x250?text=AC+Installation" alt="AC Installation in Rajkot" />
+      <img src="https://via.placeholder.com/400x250?text=AC+Servicing" alt="AC Servicing" />
+      <img src="https://via.placeholder.com/400x250?text=Office+AC+Work" alt="Office AC Installation" />
+    </div>
+    <p>You can replace these images with real photos of your work.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact A.S.V. Electronics</h2>
+    <p><strong>Phone / WhatsApp:</strong> +91 88660 65200</p>
+    <p><strong>Location:</strong> Rajkot, Gujarat</p>
+    <p>Call or WhatsApp us for fast AC service at your doorstep.</p>
+
+    <h3>Find Us on Google Maps</h3>
+    <iframe
+      src="https://www.google.com/maps?q=ASV%20Electronics%20Rajkot&output=embed"
+      width="100%"
+      height="300"
+      style="border:0; border-radius:10px;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </section>
+
+  <footer>
+    <p>© 2025 A.S.V. Electronics | AC Services in Rajkot</p>
+    <p>Trusted Cooling Solutions for Home & Office</p>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/918866065200" target="_blank">WhatsApp Chat</a>
+
+</body>
+</html>
